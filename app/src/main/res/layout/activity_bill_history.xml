@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAF7FF"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bill History"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#56318C"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your previously calculated electricity bills"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginBottom="20dp" />
+
+    <ListView
+        android:id="@+id/listViewBills"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#DDCCEE"
+        android:dividerHeight="8dp" />
+
+    <TextView
+        android:id="@+id/tvEmptyHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No bill history available yet."
+        android:textSize="15sp"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:visibility="gone"
+        android:padding="20dp" />
+
+</LinearLayout>

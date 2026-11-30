@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About ElectriCalc"
+            android:textColor="@color/dark_purple"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Learn more about our application"
+            android:textColor="@color/text_gray"
+            android:textSize="14sp" />
+
+        <!-- Application Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@color/light_purple"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚡"
+                android:textSize="48sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="ElectriCalc"
+                android:textColor="@color/dark_purple"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Electricity Bill Estimator"
+                android:textColor="@color/text_gray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Student Profile -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Student Information"
+            android:textColor="@color/dark_purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@color/light_purple"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <ImageView
+                android:layout_width="125dp"
+                android:layout_height="155dp"
+                android:contentDescription="Student profile photo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/student_photo" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="center"
+                android:text="FATIN HUSNA BINTI MOHD NOOR"
+                android:textColor="@color/dark_purple"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="Student ID: 2024297894"
+                android:textColor="@color/text_gray"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="Course: ICT602 - Mobile Technology"
+                android:textColor="@color/text_gray"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- About Application -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="About the Application"
+            android:textColor="@color/dark_purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="ElectriCalc is an electricity bill estimation application designed to help users calculate their estimated monthly electricity expenses based on electricity usage and rebate percentage."
+            android:textColor="@color/black"
+            android:lineSpacingExtra="4dp"
+            android:textSize="14sp" />
+
+        <!-- Key Features -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Key Features"
+            android:textColor="@color/dark_purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="⚡ Electricity Bill Calculation\n\n📊 Rebate Percentage Selection (0% - 5%)\n\n💾 Save Bill Records Using SQLite\n\n📋 View Previous Bill History\n\n✏️ Edit and Update Bill Records\n\n🗑️ Delete Bill Records"
+            android:textColor="@color/black"
+            android:lineSpacingExtra="4dp"
+            android:textSize="14sp" />
+
+        <!-- How to Use -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="How to Use ElectriCalc"
+            android:textColor="@color/dark_purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="1. Select the desired month from the month selection list.\n\n2. Enter your electricity usage in kWh. The accepted range is 1 to 1000 kWh.\n\n3. Select a rebate percentage using the slider (0% to 5%).\n\n4. Press the Calculate Bill button to calculate your electricity charges.\n\n5. View the total charges and final cost after rebate on the same page.\n\n6. The calculation will be saved automatically in the local database.\n\n7. Press Bill History to view your previous calculations.\n\n8. Select a bill record to view its details, edit the information or delete the record."
+            android:textColor="@color/black"
+            android:lineSpacingExtra="4dp"
+            android:textSize="14sp" />
+
+        <!-- Application Website -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Application Website"
+            android:textColor="@color/dark_purple"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvGithubLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:text="https://github.com/"
+            android:textColor="@color/dark_purple"
+            android:textSize="14sp" />
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:text="© 2026 ElectriCalc. All Rights Reserved.\nDeveloped by Fatin Husna Binti Mohd Noor."
+            android:textColor="@color/text_gray"
+            android:textSize="12sp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="15dp"
+            android:backgroundTint="@color/dark_purple"
+            android:text="Back to Home"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</ScrollView>

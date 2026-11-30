@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ElectriCalc Theme -->
+    <color name="primary_purple">#7952B3</color>
+    <color name="dark_purple">#56328A</color>
+    <color name="light_purple">#EDE4F7</color>
+    <color name="lavender">#D8C5F0</color>
+    <color name="background">#FAF8FD</color>
+    <color name="text_dark">#292333</color>
+    <color name="text_gray">#77717F</color>
+    <color name="success_green">#27845A</color>
+    <color name="error_red">#D64545</color>
+</resources>
