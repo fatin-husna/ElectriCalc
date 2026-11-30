@@ -112,7 +112,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
                 android:gravity="center"
-                android:text="Course: ICT602 - Mobile Technology"
+                android:text="Course: CDCS251 - BACHELOR OF COMPUTER SCIENCE (HONS.) NETCENTRIC COMPUTING"
                 android:textColor="@color/text_gray"
                 android:textSize="14sp" />
         </LinearLayout>
@@ -191,7 +191,7 @@
             android:layout_marginTop="10dp"
             android:autoLink="web"
             android:linksClickable="true"
-            android:text="https://github.com/"
+            android:text="https://github.com/fatin-husna/ElectriCalc"
             android:textColor="@color/dark_purple"
             android:textSize="14sp" />
 
