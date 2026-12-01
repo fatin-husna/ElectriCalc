@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background"
+    android:background="@drawable/voltie_plain_background"
     android:fillViewport="true">
 
     <LinearLayout
@@ -20,13 +20,12 @@
             android:background="@color/primary_purple"
             android:padding="18dp">
 
-            <TextView
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:gravity="center"
-                android:text="⚡"
-                android:textSize="30sp"
-                android:background="@color/white" />
+            <ImageView
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="Voltie App Logo"
+                android:scaleType="fitCenter" />
 
             <LinearLayout
                 android:layout_width="0dp"
@@ -38,7 +37,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="ElectriCalc"
+                    android:text="Voltie"
                     android:textColor="@color/white"
                     android:textSize="23sp"
                     android:textStyle="bold" />
@@ -49,7 +48,6 @@
                     android:text="Electricity Bill Estimator"
                     android:textColor="@color/white"
                     android:textSize="12sp" />
-
             </LinearLayout>
         </LinearLayout>
 
@@ -169,6 +167,17 @@
             android:textSize="16sp"
             android:textStyle="bold" />
 
+        <!-- Reset Button -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/lavender"
+            android:text="Reset"
+            android:textColor="@color/text_dark"
+            android:textSize="15sp" />
+
         <!-- Calculation Results -->
         <LinearLayout
             android:id="@+id/layoutResult"
@@ -214,7 +223,6 @@
                 android:layout_marginTop="10dp"
                 android:textColor="@color/text_gray"
                 android:textSize="12sp" />
-
         </LinearLayout>
 
         <!-- Navigation Buttons -->
@@ -234,9 +242,8 @@
             android:layout_marginTop="10dp"
             android:layout_marginBottom="20dp"
             android:backgroundTint="@color/lavender"
-            android:text="About ElectriCalc"
+            android:text="About Voltie"
             android:textColor="@color/text_dark" />
 
     </LinearLayout>
-
 </ScrollView>

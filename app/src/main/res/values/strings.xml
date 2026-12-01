@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ElectriCalc</string>
+    <string name="app_name">Voltie</string>
 
     <string-array name="months">
         <item>January</item>

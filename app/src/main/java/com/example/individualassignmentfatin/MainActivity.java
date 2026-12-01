@@ -3,6 +3,7 @@ package com.example.individualassignmentfatin;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
@@ -31,6 +32,7 @@ public class MainActivity extends AppCompatActivity {
     Button btnCalculate;
     Button btnHistory;
     Button btnAbout;
+    Button btnReset;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -52,6 +54,7 @@ public class MainActivity extends AppCompatActivity {
         btnCalculate = findViewById(R.id.btnCalculate);
         btnHistory = findViewById(R.id.btnHistory);
         btnAbout = findViewById(R.id.btnAbout);
+        btnReset = findViewById(R.id.btnReset);
 
         // Rebate SeekBar
         seekBarRebate.setMax(5);
@@ -79,6 +82,9 @@ public class MainActivity extends AppCompatActivity {
         // Calculate button
         btnCalculate.setOnClickListener(v -> calculateBill());
 
+        // Reset button
+        btnReset.setOnClickListener(v -> resetForm());
+
         // View Bill History button
         btnHistory.setOnClickListener(v -> {
             Intent intent = new Intent(
@@ -88,7 +94,7 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        // About ElectriCalc button
+        // About Voltie button
         btnAbout.setOnClickListener(v -> {
             Intent intent = new Intent(
                     MainActivity.this,
@@ -96,6 +102,28 @@ public class MainActivity extends AppCompatActivity {
             );
             startActivity(intent);
         });
+    }
+
+    // Reset input fields and calculation result
+    private void resetForm() {
+
+        etUnits.setText("");
+        etUnits.setError(null);
+
+        spinnerMonth.setSelection(0);
+
+        seekBarRebate.setProgress(0);
+        tvRebate.setText("0%");
+
+        layoutResult.setVisibility(View.GONE);
+
+        etUnits.clearFocus();
+
+        Toast.makeText(
+                this,
+                "All fields have been reset!",
+                Toast.LENGTH_SHORT
+        ).show();
     }
 
     private void calculateBill() {
@@ -124,9 +152,12 @@ public class MainActivity extends AppCompatActivity {
             etUnits.setError("Usage must be between 1 and 1000 kWh");
             etUnits.requestFocus();
 
-            Toast.makeText(this,
+            Toast.makeText(
+                    this,
                     "Please enter electricity usage from 1 to 1000 kWh",
-                    Toast.LENGTH_LONG).show();
+                    Toast.LENGTH_LONG
+            ).show();
+
             return;
         }
 
@@ -161,7 +192,7 @@ public class MainActivity extends AppCompatActivity {
         );
 
         // Show calculation result
-        layoutResult.setVisibility(LinearLayout.VISIBLE);
+        layoutResult.setVisibility(View.VISIBLE);
 
         // Save calculation into SQLite database
         long result = dbHelper.insertBill(
@@ -175,15 +206,19 @@ public class MainActivity extends AppCompatActivity {
         // Check whether data is saved successfully
         if (result != -1) {
 
-            Toast.makeText(this,
+            Toast.makeText(
+                    this,
                     "Bill calculated and saved successfully!",
-                    Toast.LENGTH_SHORT).show();
+                    Toast.LENGTH_SHORT
+            ).show();
 
         } else {
 
-            Toast.makeText(this,
+            Toast.makeText(
+                    this,
                     "Failed to save bill!",
-                    Toast.LENGTH_SHORT).show();
+                    Toast.LENGTH_SHORT
+            ).show();
         }
     }
 
